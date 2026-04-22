@@ -1,0 +1,12 @@
+{
+  "name": "cypress-e2e-web-tests",
+  "version": "1.0.0",
+  "description": "End-to-end testing project with Cypress",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}
